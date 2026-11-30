@@ -8,7 +8,7 @@
 
 ## Project Overview
 
-This project demonstrates a practical digital forensics investigation conducted as part of an academic cybersecurity assignment.
+This project demonstrates a practical digital forensics investigation .
 
 The investigation involved forensic image acquisition, cryptographic hashing, Windows Event Log examination, USB artifact identification, digital evidence analysis, and forensic reporting using FTK Imager and Autopsy.
 
